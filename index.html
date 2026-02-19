@@ -140,20 +140,799 @@
             <h2 class="section-title">Our Menu</h2>
             <div class="title-accent"></div>
             
+            <!-- Top-Level Menu Toggle -->
+            <div class="menu-type-toggle">
+                <button class="menu-type-btn active" data-menu-type="regular">Menu</button>
+                <button class="menu-type-btn" data-menu-type="catering">Catering</button>
+            </div>
+
+            <!-- ==================== REGULAR MENU ==================== -->
+            <div class="menu-type-content active" data-menu-type="regular">
+
             <div class="menu-categories">
-                <button class="category-btn active" data-category="traditional">Traditional Dishes</button>
-                <button class="category-btn" data-category="grill">Mashewy on the Grill</button>
-                <button class="category-btn" data-category="shawarma">Shawarma Boxes</button>
-                <button class="category-btn" data-category="hot-appetizers">Hot Appetizers</button>
-                <button class="category-btn" data-category="cold-appetizers">Cold Appetizers</button>
-                <button class="category-btn" data-category="oven">From the Oven</button>
-                <button class="category-btn" data-category="salads">Salads</button>
-                <button class="category-btn" data-category="desserts">Desserts</button>
-                <button class="category-btn" data-category="beverages">Beverages</button>
+                <button class="category-btn active" data-category="r-platters">Maqluba Platters</button>
+                <button class="category-btn" data-category="r-special">Special Platters</button>
+                <button class="category-btn" data-category="r-soups">Soups</button>
+                <button class="category-btn" data-category="r-salad">Salad</button>
+                <button class="category-btn" data-category="r-hot-app">Hot Appetizers</button>
+                <button class="category-btn" data-category="r-cold-app">Cold Appetizers</button>
+                <button class="category-btn" data-category="r-fatta">Fatta</button>
+                <button class="category-btn" data-category="r-laffa">Laffa / Sandwiches</button>
+                <button class="category-btn" data-category="r-arabi">Arabic Sandwich</button>
+                <button class="category-btn" data-category="r-oven">From the Oven</button>
+                <button class="category-btn" data-category="r-sides">Side Orders</button>
+                <button class="category-btn" data-category="r-desserts">Desserts</button>
+                <button class="category-btn" data-category="r-drinks">Drinks</button>
+            </div>
+
+            <!-- Maqluba Platters -->
+            <div class="menu-category active" data-category="r-platters">
+                <h3 class="category-title">Maqluba Platters</h3>
+                <p class="category-note">All served with rice or fries, hummus, babaganoush, salad, homemade bread</p>
+
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Beef Kebab (Filet Mignon)</h4>
+                        <span class="price">S $18 · L $24</span>
+                    </div>
+                    <p class="menu-description">Tender chunks of beef marinated in spices and herbs</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Chicken Kebab</h4>
+                        <span class="price">S $17 · L $24</span>
+                    </div>
+                    <p class="menu-description">Tender chunks of chicken marinated in spices and herbs</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Meat Kofta</h4>
+                        <span class="price">S $17 · L $24</span>
+                    </div>
+                    <p class="menu-description">Ground meat blended with parsley and onion</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Chicken Shawarma Platter</h4>
+                        <span class="price">$15</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Meat Shawarma Platter</h4>
+                        <span class="price">$16</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Mix Shawarma Platter</h4>
+                        <span class="price">$16</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Falafel Platter <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$12</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Lamb Chops</h4>
+                        <span class="price">3pcs $18 · 6pcs $30</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Rotisserie Whole Chicken</h4>
+                        <span class="price">$24</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Rotisserie Half Chicken</h4>
+                        <span class="price">$16</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Rotisserie Whole Plain</h4>
+                        <span class="price">$20</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Rotisserie Half Plain</h4>
+                        <span class="price">$12</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Vegan Platter <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$18</span>
+                    </div>
+                    <p class="menu-description">Fried eggplant, cauliflower, babaganoush, salad, grape leaves, falafel and hummus</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Mixed Grill</h4>
+                        <span class="price">1P $35 · 2-3P $70 · 4-6P $120</span>
+                    </div>
+                    <p class="menu-description">Chicken kabab, beef kabab, kofta kabab, and lamb chops, shawarma. Served with fries, hummus, baba, salad</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Salmon</h4>
+                        <span class="price">$25</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Shrimp</h4>
+                        <span class="price">$22</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Muskhan Baby Roll</h4>
+                        <span class="price">$12</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Special Platters -->
+            <div class="menu-category" data-category="r-special">
+                <h3 class="category-title">Maqluba Special Platters</h3>
+
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Kofta Tomato</h4>
+                        <span class="price">$22</span>
+                    </div>
+                    <p class="menu-description">Kofta kabab baked with tomato sauce, and potato</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Kofta Tahini</h4>
+                        <span class="price">$22</span>
+                    </div>
+                    <p class="menu-description">Kofta kabab baked with onion, tomato, potato &amp; pepper, topped with tahini</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Ouzi Lamb</h4>
+                        <span class="price">$36</span>
+                    </div>
+                    <p class="menu-description">Baked lamb served with vegetables and rice</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Ouzi Chicken</h4>
+                        <span class="price">$25</span>
+                    </div>
+                    <p class="menu-description">Baked Chicken served with vegetables and rice</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Mansaf</h4>
+                        <span class="price">$35</span>
+                    </div>
+                    <p class="menu-description">Stew of bone-in lamb and fermented yogurt sauce served over sajbread and rice, topped with almonds</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Muskhan</h4>
+                        <span class="price">$22</span>
+                    </div>
+                    <p class="menu-description">Fresh Taboon bread with sautéed onion, sumac, almonds, and a half chicken</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Zahir be Laban</h4>
+                        <span class="price">$29</span>
+                    </div>
+                    <p class="menu-description">Stew of bone-in lamb and fermented yogurt sauce, cauliflower, served with rice</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Kibbeh be Laban</h4>
+                        <span class="price">$22</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Maqluba Chicken</h4>
+                        <span class="price">$34</span>
+                    </div>
+                    <p class="menu-description">Chicken, Carrot, potato, cauliflower, eggplant, and rice</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Maqluba Lamb</h4>
+                        <span class="price">$46</span>
+                    </div>
+                    <p class="menu-description">Lamb, Carrot, potato, cauliflower, eggplant, and rice</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Maqlobe Chicken</h4>
+                        <span class="price">$34</span>
+                    </div>
+                    <p class="menu-description">Upside down 6 layers of chicken, carrot, potato, cauliflower, and rice</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Maqloube Vegan <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$32</span>
+                    </div>
+                    <p class="menu-description">Carrot, potato, cauliflower, eggplant, and rice</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Maqluba Shrimp</h4>
+                        <span class="price">$35</span>
+                    </div>
+                    <p class="menu-description">Shrimp, Carrot, potato, cauliflower, eggplant, and rice</p>
+                </div>
+            </div>
+
+            <!-- Soups -->
+            <div class="menu-category" data-category="r-soups">
+                <h3 class="category-title">Soups</h3>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Lentil Soup <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$7</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Mushroom Soup <span class="veg-badge">(V)</span></h4>
+                        <span class="price">$7</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Salad -->
+            <div class="menu-category" data-category="r-salad">
+                <h3 class="category-title">Salad</h3>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Arabi Salad <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">S $7 · L $12</span>
+                    </div>
+                    <p class="menu-description">Blend of scallion, tomato, mint, cucumber &amp; chopped parsley</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Fattoush</h4>
+                        <span class="price">$11</span>
+                    </div>
+                    <p class="menu-description">Finely chopped romaine lettuce, red radish, cucumber, tomato, &amp; mint, with pita chips</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Salad with Tahini <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">S $7 · L $12</span>
+                    </div>
+                    <p class="menu-description">Blend of scallion, tomato, mint, cucumber &amp; chopped parsley, with a creamy tahini dressing</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Tabbouleh</h4>
+                        <span class="price">$9</span>
+                    </div>
+                    <p class="menu-description">Finely chopped parsley mixed with bulgur, tomato, onion, olive oil, and fresh lemon juice</p>
+                </div>
+            </div>
+
+            <!-- Hot Appetizers -->
+            <div class="menu-category" data-category="r-hot-app">
+                <h3 class="category-title">Hot Appetizers</h3>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Homemade Feta Cheese Roll (3pcs)</h4>
+                        <span class="price">$6</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Falafel (4pcs) <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$3</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Fried Betenjan <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">S $8 · L $13</span>
+                    </div>
+                    <p class="menu-description">Eggplant, tahini sauce, green chili sauce, and pomegranate molasses</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Fried Zahir <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">S $8 · L $13</span>
+                    </div>
+                    <p class="menu-description">Cauliflower, tahini sauce, green chili sauce, and pomegranate molasses</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>French Fries <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">S $4 · L $9</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Foul <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">S $7 · L $13</span>
+                    </div>
+                    <p class="menu-description">Cooked fava beans with lemon and olive oil</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Sambose Yemeni (2pcs)</h4>
+                        <span class="price">$6</span>
+                    </div>
+                    <p class="menu-description">Cheese, chicken or beef</p>
+                </div>
+            </div>
+
+            <!-- Cold Appetizers -->
+            <div class="menu-category" data-category="r-cold-app">
+                <h3 class="category-title">Cold Appetizers</h3>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Babaganoush <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">S $8 · L $14</span>
+                    </div>
+                    <p class="menu-description">Oven-roasted eggplant mashed with tahini sauce, olive oil, lemon juice, garlic, &amp; parsley</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Hummus <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">S $7 · L $13</span>
+                    </div>
+                    <p class="menu-description">Freshly cooked chickpeas, blended with olive oil, tahini, lemon juice, and garlic</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Labneh <span class="veg-badge">(V)</span></h4>
+                        <span class="price">S $7 · L $13</span>
+                    </div>
+                    <p class="menu-description">Whipped yogurt paste topped with olive oil</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Muhammara <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">S $9 · L $15</span>
+                    </div>
+                    <p class="menu-description">Roasted sweet red peppers blended with walnuts, bread crumbs, garlic, onion, and pomegranate molasses</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Mixed Appetizer</h4>
+                        <span class="price">$20</span>
+                    </div>
+                    <p class="menu-description">Platter of hummus, tabbouleh, salad, babaganoush, labneh, muhammara, and the chef special of the day</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Warak Enab (8pcs) <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$12</span>
+                    </div>
+                    <p class="menu-description">Homemade Grape leaves stuffed with a blend of rice, parsley, tomato, onion &amp; our spices</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Kibbeh (3pcs)</h4>
+                        <span class="price">$8</span>
+                    </div>
+                    <p class="menu-description">Crust wheat stuff with seasoning meat, onions and herbs</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Hummus with Lahmeh</h4>
+                        <span class="price">$12</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Majadara <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$13</span>
+                    </div>
+                    <p class="menu-description">Lentil with rice and crispy fried onion</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Muskhan Baby Roll (4pcs)</h4>
+                        <span class="price">$9</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Sambosk-Lahme (3pcs)</h4>
+                        <span class="price">$5</span>
+                    </div>
+                    <p class="menu-description">Homemade Dough, butter, milk, meat, onion and our spices</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Stuffed Kosa (3pcs) <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$9</span>
+                    </div>
+                    <p class="menu-description">Persian squash stuffed with a blend of rice, parsley, tomato, onion, and our spices</p>
+                </div>
+            </div>
+
+            <!-- Fatta -->
+            <div class="menu-category" data-category="r-fatta">
+                <h3 class="category-title">Fatta</h3>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Fatta Humus <span class="veg-badge">(V)</span></h4>
+                        <span class="price">$10</span>
+                    </div>
+                    <p class="menu-description">Layers of crispy pita bread, chickpeas, garlic, tahini, and yogurt, topped with crunchy almonds and vegetable ghee</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Fatta Chicken</h4>
+                        <span class="price">$18</span>
+                    </div>
+                    <p class="menu-description">Chicken shawarma, rice, peas, chickpeas, mint, yogurt, crispy pita, and garlic sauce, topped with almonds</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Fatta Betenjan <span class="veg-badge">(V)</span></h4>
+                        <span class="price">$12</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Fatta Zahir <span class="veg-badge">(V)</span></h4>
+                        <span class="price">$12</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Fatta Lahmeh</h4>
+                        <span class="price">$20</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Laffa / Sandwiches -->
+            <div class="menu-category" data-category="r-laffa">
+                <h3 class="category-title">Laffa / Sandwiches</h3>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Laffa Falafel <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$10</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Laffa Chicken Shawarma</h4>
+                        <span class="price">$12</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Laffa Steak Sandwich</h4>
+                        <span class="price">$13</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Laffa Meat Shawarma</h4>
+                        <span class="price">$13</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Laffa Mix</h4>
+                        <span class="price">$13</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Laffa Chicken Kebab</h4>
+                        <span class="price">$12</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Laffa Kofta Kebab</h4>
+                        <span class="price">$13</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Laffa Fattoosh Shawarma Meat</h4>
+                        <span class="price">$13</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Laffa Fattoosh Shawarma Chicken</h4>
+                        <span class="price">$12</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Laffa Vegan <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$10</span>
+                    </div>
+                    <p class="menu-description">Zahir, Betenjan, potato, Arab salad, lettuce, tahini sauce, pomegranate</p>
+                </div>
+            </div>
+
+            <!-- Arabic Sandwich -->
+            <div class="menu-category" data-category="r-arabi">
+                <h3 class="category-title">Arabic Sandwich</h3>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Arabi Beef Kofta</h4>
+                        <span class="price">$15</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Arabi Chicken Kebab</h4>
+                        <span class="price">$14</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Arabi Chicken Shawarma</h4>
+                        <span class="price">$14</span>
+                    </div>
+                    <p class="menu-description">Pressed, cut sandwich served with sauce, fries, pickles, and coleslaw</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Arabi Meat Shawarma</h4>
+                        <span class="price">$15</span>
+                    </div>
+                    <p class="menu-description">Pressed, cut sandwich served with sauce, fries, pickles and coleslaw</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Arabi Falafel <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$12</span>
+                    </div>
+                    <p class="menu-description">Pressed, cut sandwich served with sauce, fries, pickles, hummus, and arabic salad</p>
+                </div>
+            </div>
+
+            <!-- From the Oven -->
+            <div class="menu-category" data-category="r-oven">
+                <h3 class="category-title">From the Oven</h3>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Cheese Manakish <span class="veg-badge">(V)</span></h4>
+                        <span class="price">$9</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Chicken Shawarma Pizza</h4>
+                        <span class="price">$12</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Meat Pie</h4>
+                        <span class="price">$4</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Meat Shawarma Pizza</h4>
+                        <span class="price">$15</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Muskhan Pizza</h4>
+                        <span class="price">$12</span>
+                    </div>
+                    <p class="menu-description">Onion, chicken, sumac, olive oil, pine nuts, almonds, and fresh mozzarella cheese</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Spinach Pie <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$4</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Zatar Manakish <span class="vegan-badge">🌿</span></h4>
+                        <span class="price">$7</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Lahmeh Beajeen</h4>
+                        <span class="price">$8</span>
+                    </div>
+                    <p class="menu-description">Ground meat, tomato, onion</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Manakish Cocktail <span class="veg-badge">(V)</span></h4>
+                        <span class="price">$8</span>
+                    </div>
+                    <p class="menu-description">Half zatar and Half Cheese</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Egg Manakish</h4>
+                        <span class="price">$6</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Small Manakish</h4>
+                        <span class="price">$4 each</span>
+                    </div>
+                    <p class="menu-description">Zatar $4 · Cheese $4 · Lahmen Beajeen $4 · Muhammara Manakish $4</p>
+                </div>
+            </div>
+
+            <!-- Side Orders -->
+            <div class="menu-category" data-category="r-sides">
+                <h3 class="category-title">Side Orders</h3>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Shark Bread</h4>
+                        <span class="price">$1</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Homemade Pita Bread (2pcs)</h4>
+                        <span class="price">$1</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Garlic Sauce</h4>
+                        <span class="price">2oz $1 · 8oz $5</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Tahini Sauce</h4>
+                        <span class="price">2oz $1 · 8oz $5</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-category" data-category="r-desserts">
+                <h3 class="category-title">Desserts</h3>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Baklava (3pcs)</h4>
+                        <span class="price">$6</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Basbosah</h4>
+                        <span class="price">$6</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Kunafa</h4>
+                        <span class="price">$10</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Rice Pudding</h4>
+                        <span class="price">$4</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Jello</h4>
+                        <span class="price">$4</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Custard</h4>
+                        <span class="price">$4</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div class="menu-category" data-category="r-drinks">
+                <h3 class="category-title">Drinks</h3>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Arabic Coffee</h4>
+                        <span class="price">$8</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Tea Pot</h4>
+                        <span class="price">$6</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Ayran</h4>
+                        <span class="price">$3</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Kazoz</h4>
+                        <span class="price">$3</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Laziza</h4>
+                        <span class="price">$3</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Mint Lemonade</h4>
+                        <span class="price">$6</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Soft Drink</h4>
+                        <span class="price">$2</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Snapple</h4>
+                        <span class="price">$3</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Water</h4>
+                        <span class="price">$2</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4>Cup of Tea / Flavour Tea</h4>
+                        <span class="price">$2</span>
+                    </div>
+                </div>
+            </div>
+
+            </div><!-- end regular menu -->
+
+            <!-- ==================== CATERING MENU ==================== -->
+            <div class="menu-type-content" data-menu-type="catering">
+
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="c-traditional">Traditional Dishes</button>
+                <button class="category-btn" data-category="c-grill">Mashewy on the Grill</button>
+                <button class="category-btn" data-category="c-shawarma">Shawarma Boxes</button>
+                <button class="category-btn" data-category="c-hot-appetizers">Hot Appetizers</button>
+                <button class="category-btn" data-category="c-cold-appetizers">Cold Appetizers</button>
+                <button class="category-btn" data-category="c-oven">From the Oven</button>
+                <button class="category-btn" data-category="c-salads">Salads</button>
+                <button class="category-btn" data-category="c-desserts">Desserts</button>
+                <button class="category-btn" data-category="c-beverages">Beverages</button>
             </div>
 
             <!-- Traditional Dishes -->
-            <div class="menu-category active" data-category="traditional">
+            <div class="menu-category active" data-category="c-traditional">
                 <h3 class="category-title">Traditional Dishes</h3>
                 
                 <div class="menu-item">
@@ -311,7 +1090,7 @@
             </div>
 
             <!-- Mashewy on the Grill -->
-            <div class="menu-category" data-category="grill">
+            <div class="menu-category" data-category="c-grill">
                 <h3 class="category-title">Mashewy on the Grill</h3>
                 <p class="category-note">All dishes served with rice, hummus, baba ghanoush and salad.</p>
                 
@@ -389,7 +1168,7 @@
             </div>
 
             <!-- Shawarma Boxes -->
-            <div class="menu-category" data-category="shawarma">
+            <div class="menu-category" data-category="c-shawarma">
                 <h3 class="category-title">Shawarma Boxes</h3>
                 <p class="category-note">All Shawarma boxes are served with fries, garlic and tahini sauce, and pickles.</p>
                 
@@ -467,7 +1246,7 @@
             </div>
 
             <!-- Hot Appetizers -->
-            <div class="menu-category" data-category="hot-appetizers">
+            <div class="menu-category" data-category="c-hot-appetizers">
                 <h3 class="category-title">Hot Appetizers</h3>
                 
                 <div class="menu-item">
@@ -561,7 +1340,7 @@
             </div>
 
             <!-- Cold Appetizers -->
-            <div class="menu-category" data-category="cold-appetizers">
+            <div class="menu-category" data-category="c-cold-appetizers">
                 <h3 class="category-title">Cold Appetizers</h3>
                 <p class="category-note">Serves 4 persons each</p>
                 
@@ -607,7 +1386,7 @@
             </div>
 
             <!-- From the Oven -->
-            <div class="menu-category" data-category="oven">
+            <div class="menu-category" data-category="c-oven">
                 <h3 class="category-title">From the Oven</h3>
                 
                 <div class="menu-item">
@@ -689,7 +1468,7 @@
             </div>
 
             <!-- Salads -->
-            <div class="menu-category" data-category="salads">
+            <div class="menu-category" data-category="c-salads">
                 <h3 class="category-title">Salads</h3>
                 <p class="category-note">Serves 6-8 persons</p>
                 
@@ -719,7 +1498,7 @@
             </div>
 
             <!-- Desserts -->
-            <div class="menu-category" data-category="desserts">
+            <div class="menu-category" data-category="c-desserts">
                 <h3 class="category-title">Desserts</h3>
                 <p class="category-note">Individual portions</p>
                 
@@ -766,7 +1545,7 @@
             </div>
 
             <!-- Beverages -->
-            <div class="menu-category" data-category="beverages">
+            <div class="menu-category" data-category="c-beverages">
                 <h3 class="category-title">Beverages</h3>
                 
                 <div class="menu-item">
@@ -816,6 +1595,13 @@
                     </div>
                     <p class="menu-description">Bottled still water.</p>
                 </div>
+            </div>
+
+            </div><!-- end catering menu -->
+
+            <div class="menu-footer-notes">
+                <p>🌿 = VEGAN &nbsp;&nbsp; (V) = VEGETARIAN</p>
+                <p>Prices subject to change without notice</p>
             </div>
         </div>
     </section>

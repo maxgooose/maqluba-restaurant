@@ -49,32 +49,62 @@ window.addEventListener('scroll', () => {
     lastScroll = currentScroll;
 });
 
-// Menu Category Filter
-const categoryButtons = document.querySelectorAll('.category-btn');
-const menuCategories = document.querySelectorAll('.menu-category');
+// Menu Type Toggle (Menu vs Catering)
+const menuTypeButtons = document.querySelectorAll('.menu-type-btn');
+const menuTypeContents = document.querySelectorAll('.menu-type-content');
 
-categoryButtons.forEach(button => {
-    button.addEventListener('click', () => {
-        // Remove active class from all buttons
-        categoryButtons.forEach(btn => btn.classList.remove('active'));
+menuTypeButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+        const type = btn.getAttribute('data-menu-type');
         
-        // Add active class to clicked button
+        // Toggle active on type buttons
+        menuTypeButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        
+        // Toggle active on content containers
+        menuTypeContents.forEach(c => c.classList.remove('active'));
+        const activeContent = document.querySelector(`.menu-type-content[data-menu-type="${type}"]`);
+        if (activeContent) {
+            activeContent.classList.add('active');
+            
+            // Activate first category button and category in the new content
+            const firstCatBtn = activeContent.querySelector('.category-btn');
+            const allCatBtns = activeContent.querySelectorAll('.category-btn');
+            const allCats = activeContent.querySelectorAll('.menu-category');
+            
+            allCatBtns.forEach(b => b.classList.remove('active'));
+            allCats.forEach(c => c.classList.remove('active'));
+            
+            if (firstCatBtn) {
+                firstCatBtn.classList.add('active');
+                const firstCat = activeContent.querySelector(`.menu-category[data-category="${firstCatBtn.getAttribute('data-category')}"]`);
+                if (firstCat) firstCat.classList.add('active');
+            }
+        }
+    });
+});
+
+// Menu Category Filter (works within each menu-type-content)
+document.querySelectorAll('.category-btn').forEach(button => {
+    button.addEventListener('click', () => {
+        // Find the parent content container
+        const container = button.closest('.menu-type-content');
+        if (!container) return;
+        
+        // Remove active from sibling buttons
+        container.querySelectorAll('.category-btn').forEach(btn => btn.classList.remove('active'));
         button.classList.add('active');
         
-        // Get the category to show
         const categoryToShow = button.getAttribute('data-category');
         
-        // Hide all categories
-        menuCategories.forEach(category => {
-            category.classList.remove('active');
-        });
+        // Hide all categories in this container
+        container.querySelectorAll('.menu-category').forEach(cat => cat.classList.remove('active'));
         
-        // Show the selected category
-        const selectedCategory = document.querySelector(`.menu-category[data-category="${categoryToShow}"]`);
-        if (selectedCategory) {
-            selectedCategory.classList.add('active');
+        // Show selected
+        const selected = container.querySelector(`.menu-category[data-category="${categoryToShow}"]`);
+        if (selected) {
+            selected.classList.add('active');
             
-            // Smooth scroll to menu section
             const menuSection = document.getElementById('menu');
             const navbarHeight = navbar.offsetHeight;
             const targetPosition = menuSection.offsetTop - navbarHeight;
